@@ -1,0 +1,7 @@
+Công Ty TNHH TM DV XNK BAK chuyên cung cấp các **[phụ kiện điện thoại giá sỉ](https://bak.com.vn/)** hàng đầu trên toàn quốc, sau gần 10 năm thành lập chúng tôi nhận ra rằng mối quan hệ lâu dài của khách hàng với chúng tôi là ở chất lượng, chúng tôi luôn hoạt động với phương châm “chất lượng là hàng đầu”, chúng tôi cung cấp các linh kiện, phụ kiện chất lượng đảm bảo với mức chi phí hợp lý nhất cho bạn lựa chọn.
+
+![linh kien dien thoai](https://bak.com.vn/wp-content/uploads/2015/07/linh-kien-dien-thoai-gia-si-re-tai-bak.jpg)
+
+Với độ dày kinh nghiệm chúng tôi tin rằng các bạn sẽ hài lòng với các sản phẩm của chúng tôi về chất lượng cũng như giá thành hợp lý nhất mà không phải cửa hàng nào cũng có được.
+
+Nắm bắt được nhu cầu thị trường **[mua bán linh kiện điện thoại](https://bak.com.vn/)**, linh kiện máy tính bảng, phụ kiện giá rẻ các loại tại TPHCM và 64 tỉnh thành ở Việt Nam. Trung tâm phân phối linh kiện điện thoại và máy tính bảng BAK chuyên bán linh kiện điện thoại, máy tách ép kính trọn bộ, màn hình cảm ứng điện thoại, Pin điện thoại, Tai nghe điện thoại, dây nguồn điện thoại, sạc điện thoại, vỏ điện thoại, ốp lưng điện thoại, bao da điện thoại, cáp điện thoại, tất cả các dòng điện thoại di động.
